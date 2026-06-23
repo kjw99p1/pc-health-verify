@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+certs.db
+server.log
+.env

@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: pc-health-verify
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: BASE_URL
+        sync: false   # 배포 후 실제 URL로 채움 (예: https://pc-health-verify.onrender.com)
